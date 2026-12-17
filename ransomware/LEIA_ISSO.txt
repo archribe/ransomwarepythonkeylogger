@@ -1,0 +1,10 @@
+===== SIMULACAO EDUCACIONAL — NAO E UM ATAQUE REAL =====
+Laboratorio do desafio DIO. Nao pague nenhum resgate.
+Para restaurar os arquivos de teste: python descriptografar.py
+
+Seus arquivos foram criptografados!
+Envie 1 bitcoin para o endereco X e envie o comprovante!
+Depois disso, enviaremos a chave para voce recuperar seus dados.
+
+O trecho acima reproduz o exemplo visto em aula e so vale
+para os arquivos ficticios da pasta test_files.

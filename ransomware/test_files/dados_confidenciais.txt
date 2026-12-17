@@ -1,0 +1,5 @@
+DADOS FICTICIOS — laboratorio educacional DIO
+Nome: Usuario de Teste
+E-mail: teste.lab@example.com
+Observacao: este arquivo existe apenas para ser criptografado e restaurado no desafio.
+Nao contem dados reais de nenhuma pessoa.
