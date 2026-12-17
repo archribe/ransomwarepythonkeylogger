@@ -210,16 +210,5 @@ Adaptacoes em relacao ao exemplo cru da aula, permitidas pelo enunciado ("adapta
 - o e-mail de laboratorio so pode ir para a mesma conta que envia;
 - ESC encerra o keylogger, para nao ficar um gancho aberto depois da aula.
 
-## Publicar
 
-O passo a passo para criar o repositorio publico e o texto pronto para colar na entrega da DIO estao em [COMO-PUBLICAR-NO-GITHUB.md](COMO-PUBLICAR-NO-GITHUB.md).
-
-Prints sao opcionais. A lista do que fotografar, sem capturar senha nem `chave.key`, esta em [images/LEIA-ME.md](images/LEIA-ME.md).
-
-## Referencias
-
-- Documentacao do Python: [https://docs.python.org/3/](https://docs.python.org/3/)
-- Fernet: [https://cryptography.io/en/latest/fernet/](https://cryptography.io/en/latest/fernet/)
-- pynput: [https://pypi.org/project/pynput/](https://pypi.org/project/pynput/)
-- smtplib: [https://docs.python.org/3/library/smtplib.html](https://docs.python.org/3/library/smtplib.html)
 - GitHub: [https://docs.github.com/](https://docs.github.com/)
